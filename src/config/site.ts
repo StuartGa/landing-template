@@ -10,7 +10,7 @@ export const siteConfig = {
     'Descripción breve de tu empresa para buscadores. Máximo ~160 caracteres recomendado.',
   keywords: ['industria', 'servicios', 'México', 'tu marca'],
   /** Production URL without trailing slash */
-  url: 'https://tu-usuario.github.io/tu-repo',
+  url: 'https://stuartga.github.io/landing-template',
   locale: 'es_MX',
   lang: 'es',
   ogImage: '/images/hero.webp',
@@ -19,7 +19,7 @@ export const siteConfig = {
   phone: '+52-55-0000-0000',
   country: 'MX',
   /** GitHub Pages base path — must match `base` in vite.config.ts */
-  basePath: '/tu-repo/',
+  basePath: '/landing-template/',
   /** Navigation anchors that must exist in `siteContent.navigation` */
   requiredNavAnchors: ['#inicio', '#productos', '#nosotros', '#contacto'] as const,
 } as const

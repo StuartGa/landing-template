@@ -77,8 +77,11 @@ src/
 ## Deploy (GitHub Pages)
 
 1. Crear repo en GitHub
-2. Settings → Pages → GitHub Actions
-3. Push a `main` — el workflow `.github/workflows/deploy.yml` hace test + build + deploy
+2. Ejecutar `npm run setup` con el **slug exacto del repo** (define `base` en Vite)
+3. Settings → Pages → GitHub Actions
+4. Push a `main`
+
+> Si publicas este repo plantilla en `landing-template`, el `base` debe ser `/landing-template/` (ya configurado en producción).
 
 ## Relación con Conciron
 
