@@ -1,0 +1,18 @@
+{
+  "name": "landing-template",
+  "short_name": "Landing",
+  "description": "Plantilla de landing page de una sola página.",
+  "start_url": "/tu-repo/",
+  "scope": "/tu-repo/",
+  "display": "standalone",
+  "background_color": "#131313",
+  "theme_color": "#131313",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "/tu-repo/images/logo-icon.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
