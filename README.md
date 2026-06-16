@@ -82,7 +82,9 @@ src/
 
 ## Relación con Conciron
 
-Este repo es la **plantilla limpia**. El sitio de Conciron vive en su propio repositorio (`conciron-landing`) como implementación de referencia.
+Este repo es la **plantilla maestra**. El sitio de Conciron vive en su propio repositorio (`conciron-landing`) como implementación de referencia.
+
+**Ejemplo de cliente generado desde la plantilla:** [nova-industrial-landing](https://github.com/StuartGa/nova-industrial-landing) · [Demo](https://stuartga.github.io/nova-industrial-landing/)
 
 ## Stack
 
